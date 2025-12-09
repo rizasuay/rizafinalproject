@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.head {
+    text-align: center;
+    padding-top: 60px;
+    color: #e8e8e8;
+
+
+}
+
+.header {
+    background-color: #40aeda;
+
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-color: #0a73b9;
+    padding: 10px;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+
+.home {
+    background: #dbdada;
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+}
+
+.intro {
+    text-align: start;
+    color: #7e7e7e;
+    padding: 50px;
+    margin: 100px;
+}
+
+.photo img {
+    width: 150px;
+    border-radius: 220px;
+    padding: 70px;
+}
+
+.project {
+    background: #dbdada;
+}
+
+.about {
+    background: #dbdada;
+}
+
+.box {
+    display: flex;
+    justify-content: space-around;
+}
+
+.box .project-box1 {
+    margin-left: 200px;
+}
+
+.box .project-box2 {
+    margin-right: 200px;
+}
+
+.project-box1 {
+    background: rgb(93, 168, 783);
+    padding: 20px;
+    width: 150px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+    padding: 50px;
+
+}
+
+.project-box2 {
+    background: rgb(93, 168, 783);
+    padding: 20px;
+    width: 150px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+    padding: 50px;
+
+}
+.project-box3 {
+    background: rgb(93, 168, 783);
+    padding: 20px;
+    width: 150px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+    padding: 50px;
+}
+
+.project{
+    text-align: center;
+    background-color: #f2f2f2;
+}
+
+.about {
+    text-align: center;
+    background-color: #f2f2f2;
+}
